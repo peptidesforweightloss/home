@@ -1,5 +1,5 @@
 if(location.protocol==='file:'){
- document.querySelectorAll('a[href]').forEach(a=>{let path=a.getAttribute('href');if(path.startsWith('.')&&path.endsWith('/'))a.setAttribute('href',path+'index.html')})
+ document.querySelectorAll('a[href]').forEach(a=>{let path=a.getAttribute('href');if(path.startsWith('.')&&path.split('?')[0].endsWith('/'))a.setAttribute('href',path.replace(/\/(?=\?|$)/,'/index.html'))})
 }
 const links=[...document.querySelectorAll('aside a')];
 if(links.length){

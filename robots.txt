@@ -1,6 +1,3 @@
----
-layout: null
----
 User-agent: *
 Allow: /
-Sitemap: {{ "/sitemap.xml" | absolute_url }}
+Sitemap: https://peptidesforweightloss.github.io/home/sitemap.xml
