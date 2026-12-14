@@ -1,3 +1,6 @@
+if(location.protocol==='file:'){
+ document.querySelectorAll('a[href]').forEach(a=>{let path=a.getAttribute('href');if(path.startsWith('.')&&path.endsWith('/'))a.setAttribute('href',path+'index.html')})
+}
 const links=[...document.querySelectorAll('aside a')];
 if(links.length){
  const track=()=>{let index=0;links.forEach((a,i)=>{if(document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<140)index=i});links.forEach((a,i)=>a.classList.toggle('active',i===index))};

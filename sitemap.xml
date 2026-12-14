@@ -1,0 +1,19 @@
+---
+layout: null
+---
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ '/about/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/authors/kayla-blanton/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/certificates/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/contact/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/cookie-policy/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/editorial-policy/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/faq/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/medical-disclaimer/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/privacy-policy/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/research-use-only-policy/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/shipping-return-policy/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/sitemap/' | absolute_url | xml_escape }}</loc></url>
+<url><loc>{{ '/terms-of-service/' | absolute_url | xml_escape }}</loc></url>
+</urlset>
